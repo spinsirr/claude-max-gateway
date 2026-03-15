@@ -33,12 +33,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/atalovesyou/claude-max-api-proxy"
+    "url": "https://github.com/spinsirr/claude-max-gateway"
   },
   "bugs": {
-    "url": "https://github.com/atalovesyou/claude-max-api-proxy/issues"
+    "url": "https://github.com/spinsirr/claude-max-gateway/issues"
   },
-  "homepage": "https://github.com/atalovesyou/claude-max-api-proxy#readme",
+  "homepage": "https://github.com/spinsirr/claude-max-gateway#readme",
   "dependencies": {
     "express": "^4.21.2",
     "uuid": "^11.0.5"
