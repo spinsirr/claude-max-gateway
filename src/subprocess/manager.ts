@@ -34,7 +34,7 @@ export interface SubprocessEvents {
   raw: (line: string) => void;
 }
 
-const DEFAULT_TIMEOUT = 300000; // 5 minutes
+const DEFAULT_TIMEOUT = 1800000; // 30 minutes (matches openclaw timeoutSeconds)
 
 export class ClaudeSubprocess extends EventEmitter {
   private process: ChildProcess | null = null;

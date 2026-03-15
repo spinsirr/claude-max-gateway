@@ -1,15 +1,16 @@
 {
-  "name": "claude-max-api-proxy",
+  "name": "claude-max-gateway",
   "version": "1.0.0",
-  "description": "Use your Claude Max subscription with any OpenAI-compatible client. Wraps Claude Code CLI as an OpenAI-compatible API server.",
+  "description": "Use your Claude Max subscription with any OpenAI or Anthropic API client. Dual-format gateway supporting both OpenAI and Anthropic Messages API via Claude Code CLI.",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
+    "claude-max-gateway": "dist/server/standalone.js",
     "claude-max-api": "dist/server/standalone.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "npx tsc",
     "dev": "tsc --watch",
     "start": "node dist/server/standalone.js",
     "test": "node --test dist/**/*.test.js",
@@ -22,13 +23,13 @@
     "claude-code",
     "claude-max",
     "openai-compatible",
-    "api-server",
-    "oauth",
-    "clawdbot",
+    "anthropic-messages",
+    "api-gateway",
+    "openclaw",
     "llm",
     "ai"
   ],
-  "author": "Atal Ashutosh",
+  "author": "spenc",
   "license": "MIT",
   "repository": {
     "type": "git",
